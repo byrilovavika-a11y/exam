@@ -1,0 +1,10 @@
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\bin\Debug\Airoprt.exe.config
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\bin\Debug\Airoprt.exe
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\bin\Debug\Airoprt.pdb
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.csproj.AssemblyReference.cache
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.Form1.resources
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.Properties.Resources.resources
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.csproj.GenerateResource.cache
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.csproj.CoreCompileInputs.cache
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.exe
+C:\Users\student305.IT\Documents\Airoprt\Airoprt\obj\Debug\Airoprt.pdb
